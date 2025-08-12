@@ -1,8 +1,8 @@
-function customreact(maincontainer,container) {
-    let domelemnet=document.createElement(maincontainer.tye);
-    domelemnet.innerHTML=maincontainer.children;
+function customreact(maincontainer, container) {
+    let domelemnet = document.createElement(maincontainer.tye);
+    domelemnet.innerHTML = maincontainer.children;
     for (const prop in maincontainer.props) {
-        domelemnet.setAttribute(prop,maincontainer.props[prop])
+        domelemnet.setAttribute(prop, maincontainer.props[prop])
     }
     container.appendChild(domelemnet);
 
@@ -12,10 +12,9 @@ let maincontainer = {
     props: {
         href: 'https://google.com',
         target: '_blank'
-
     },
     children: "click me to visit gooogle"
 
 }
-let container=document.querySelector('#root');
-customreact(maincontainer,container);
+let container = document.getElementById('root');
+customreact(maincontainer, container);
